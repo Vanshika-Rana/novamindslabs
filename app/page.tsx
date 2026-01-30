@@ -5,67 +5,7 @@
 // ─────────────────────────────────────────────────────────────
 
 import InteractiveHero from "./components/InteractiveHero";
-
-// Navbar Component
-function Navbar() {
-	return (
-		<nav className='fixed top-0 left-0 right-0 z-50 px-4 sm:px-6 lg:px-8 py-3 sm:py-4 bg-white/50 backdrop-blur-xl border-b border-white/30 shadow-lg shadow-lavender-500/5'>
-			<div className='max-w-7xl mx-auto flex items-center justify-between'>
-				{/* Logo */}
-				<a href='#' className='flex items-center gap-2 sm:gap-3 group'>
-					<div className='w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-linear-to-br from-lavender-500 to-violet-600 flex items-center justify-center shadow-lg shadow-lavender-500/25'>
-						<span className='text-white font-bold text-base sm:text-lg'>
-							N
-						</span>
-					</div>
-					<span className='text-lavender-950 font-semibold text-base sm:text-lg tracking-tight group-hover:text-lavender-700 transition-colors'>
-						NovaMinds Labs
-					</span>
-				</a>
-
-				{/* Nav links - hidden on mobile */}
-				<div className='hidden md:flex items-center gap-6 lg:gap-8'>
-					<a
-						href='#about'
-						className='text-lavender-700 hover:text-lavender-950 transition-colors text-sm'>
-						About
-					</a>
-					<a
-						href='#vision'
-						className='text-lavender-700 hover:text-lavender-950 transition-colors text-sm'>
-						Vision & Mission
-					</a>
-					<a
-						href='#explore'
-						className='text-lavender-700 hover:text-lavender-950 transition-colors text-sm'>
-						Explore
-					</a>
-					<a
-						href='#process'
-						className='text-lavender-700 hover:text-lavender-950 transition-colors text-sm'>
-						Process
-					</a>
-				</div>
-
-				{/* Mobile menu button */}
-				<button className='md:hidden p-2 text-lavender-700 hover:text-lavender-950 transition-colors'>
-					<svg
-						className='w-6 h-6'
-						fill='none'
-						stroke='currentColor'
-						viewBox='0 0 24 24'>
-						<path
-							strokeLinecap='round'
-							strokeLinejoin='round'
-							strokeWidth={2}
-							d='M4 6h16M4 12h16M4 18h16'
-						/>
-					</svg>
-				</button>
-			</div>
-		</nav>
-	);
-}
+import Navbar from "./components/Navbar";
 
 // About Section Component
 function AboutSection() {
