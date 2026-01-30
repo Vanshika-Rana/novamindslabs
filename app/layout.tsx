@@ -76,7 +76,7 @@ export const metadata: Metadata = {
 		shortcut: "/favicon.ico",
 		apple: "/favicon.ico",
 	},
-	metadataBase: new URL("https://novamindslabs.com"),
+	metadataBase: new URL("https://www.novamindslabs.xyz"),
 };
 
 export const viewport: Viewport = {
@@ -93,9 +93,6 @@ export default function RootLayout({
 }>) {
 	return (
 		<html lang='en'>
-			<head>
-				<link rel='icon' href='/favicon.ico' sizes='any' />
-			</head>
 			<body
 				className={`${geistSans.variable} ${crimsonPro.variable} antialiased`}>
 				{children}
